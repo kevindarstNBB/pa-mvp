@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base href="/pa-mvp/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PAliability.com — The complete resource hub for physician assistants and physician associates navigating professional liability and malpractice insurance. Free guides, state-by-state breakdowns, specialty coverage guides, and expert risk management advice.">
+  <title>PA Malpractice Insurance Resource Hub | Professional Liability Guides for Physician Assistants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "PAliability.com",
+    "url": "https://paliability.com",
+    "description": "The complete professional liability and malpractice insurance resource hub for physician assistants and physician associates",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://paliability.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ── NAVIGATION ─────────────────────────────────────────── -->
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="" class="nav-logo" aria-label="PAliability.com Home">
+      <div class="nav-logo-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6L12 2zm-1 7h2v2h2v2h-2v2h-2v-2H9v-2h2V9z"/></svg>
+      </div>
+      <span class="nav-logo-text">PA<span>liability</span>.com</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li class="nav-item">
+        <a href="categories/insurance-101/" class="flex items-center gap-3">
+          Insurance Basics
+          <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown" role="menu">
+          <a href="articles/what-is-pa-malpractice-insurance/" role="menuitem">What Is PA Malpractice Insurance?</a>
+          <a href="articles/claims-made-vs-occurrence/" role="menuitem">Claims-Made vs. Occurrence</a>
+          <a href="articles/tail-coverage-guide/" role="menuitem">Tail Coverage Explained</a>
+          <a href="categories/insurance-101/" role="menuitem">View All →</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="categories/career-stages/" class="flex items-center gap-3">
+          Career Guides
+          <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown" role="menu">
+          <a href="articles/pa-student-insurance/" role="menuitem">PA Students</a>
+          <a href="articles/employer-policy-gaps/" role="menuitem">Employed PAs</a>
+          <a href="articles/pa-practice-ownership/" role="menuitem">PA Practice Owners</a>
+          <a href="categories/career-stages/" role="menuitem">View All →</a>
+        </div>
+      </li>
+      <li><a href="categories/specialty-guides/">Specialty Guides</a></li>
+      <li><a href="categories/state-guides/">By State</a></li>
+      <li><a href="categories/buying-guide/">Buying Guide</a></li>
+      <li><a href="resources/">Resources</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="nav-search-btn" id="search-btn" aria-label="Open search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <a href="#get-coverage" class="btn btn--primary btn--sm">Get Coverage →</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <nav>
+    <a href="categories/insurance-101/">Insurance Basics</a>
+    <a href="categories/career-stages/">Career Guides</a>
+    <a href="categories/specialty-guides/">Specialty Guides</a>
+    <a href="categories/state-guides/">By State</a>
+    <a href="categories/buying-guide/">Buying Guide</a>
+    <a href="categories/risk-management/">Risk Management</a>
+    <a href="resources/">External Resources</a>
+    <a href="about/">About</a>
+  </nav>
+  <div class="mobile-menu-cta">
+    <a href="#get-coverage" class="btn btn--primary btn--full">Get PA Coverage →</a>
+  </div>
+</div>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" class="search-input" id="search-input" placeholder="Search guides, articles, states…" autocomplete="off" aria-label="Search articles">
+    </div>
+  </div>
+</div>
+
+<!-- ── MAIN ────────────────────────────────────────────────── -->
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          Free educational resource — no sales pressure
+        </div>
+
+        <h1 id="hero-heading">
+          Everything Physician Assistants Need to Know About
+          <span>Professional Liability Insurance</span>
+        </h1>
+
+        <p>
+          From PA school clinicals to surgical first assist and independent practice — unbiased, in-depth guides written specifically for PAs. Understand your coverage, protect your license, and navigate the supervisory relationship with confidence.
+        </p>
+
+        <div class="hero-actions">
+          <a href="categories/insurance-101/" class="btn btn--primary btn--lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6L12 2z"/></svg>
+            Start with the Basics
+          </a>
+          <a href="categories/buying-guide/" class="btn btn--ghost btn--lg">Compare Your Options</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Site statistics">
+          <div>
+            <span class="hero-stat-num">50+</span>
+            <span class="hero-stat-label">In-depth guides</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">168K+</span>
+            <span class="hero-stat-label">Licensed PAs in the U.S.</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">8</span>
+            <span class="hero-stat-label">States with PA modernization laws</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">Free</span>
+            <span class="hero-stat-label">Always</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar" aria-label="Key statistics">
+    <div class="container">
+      <div class="trust-bar-inner">
+        <div class="trust-item">
+          <span class="trust-num">168K+</span>
+          <span class="trust-label">licensed PAs practicing in the United States</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">$187K</span>
+          <span class="trust-label">average PA malpractice indemnity payment</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">1.4–2.4</span>
+          <span class="trust-label">malpractice payments per 1,000 PAs annually</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">Rising</span>
+          <span class="trust-label">PA claims as scope of practice expands nationwide</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOPIC CATEGORIES -->
+  <section class="section section--alt" aria-labelledby="categories-heading">
+    <div class="container">
+      <span class="section-label">Explore by Topic</span>
+      <h2 class="section-title" id="categories-heading">Everything You Need, Organized for PAs</h2>
+      <p class="section-desc">Whether you're a PA student, newly certified, employed in a surgical team, or building your own practice — find exactly what you need.</p>
+
+      <div class="categories-grid">
+
+        <a href="categories/insurance-101/" class="category-card cat--ins101">
+          <div class="cat-icon" aria-hidden="true">🛡️</div>
+          <h3>Insurance Basics</h3>
+          <p>New to professional liability? Start here. Understand policy types, coverage limits, and what PA-specific malpractice insurance does and doesn't cover — in plain language.</p>
+          <div class="cat-meta">
+            <span class="cat-count">12 guides</span>
+            <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="categories/career-stages/" class="category-card cat--career">
+          <div class="cat-icon" aria-hidden="true">🎓</div>
+          <h3>Career Stage Guides</h3>
+          <p>Coverage needs evolve at every stage. From PA students in clinical rotations and new graduates to employed PAs, locum tenens providers, and practice owners.</p>
+          <div class="cat-meta">
+            <span class="cat-count">8 guides</span>
+            <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="categories/specialty-guides/" class="category-card cat--specialty">
+          <div class="cat-icon" aria-hidden="true">⚕️</div>
+          <h3>Specialty Guides</h3>
+          <p>Surgical first assist, emergency medicine, dermatology, orthopedics, primary care — your specialty shapes your risk profile. Get coverage guidance tailored to your PA practice area.</p>
+          <div class="cat-meta">
+            <span class="cat-count">10 guides</span>
+            <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="categories/state-guides/" class="category-card cat--state">
+          <div class="cat-icon" aria-hidden="true">🗺️</div>
+          <h3>State-by-State Guides</h3>
+          <p>Supervisory agreement requirements, OTP (Optimal Team Practice) states, and insurance mandates vary dramatically. Find your state's rules for PA practice and coverage.</p>
+          <div class="cat-meta">
+            <span class="cat-count">15+ state guides</span>
+            <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="categories/buying-guide/" class="category-card cat--buying">
+          <div class="cat-icon" aria-hidden="true">💡</div>
+          <h3>Buying Guide</h3>
+          <p>Ready to compare PA malpractice policies? Learn the questions to ask, red flags to avoid, how to read the fine print, and what separates a quality PA policy from a generic one.</p>
+          <div class="cat-meta">
+            <span class="cat-count">7 guides</span>
+            <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="categories/risk-management/" class="category-card cat--risk">
+          <div class="cat-icon" aria-hidden="true">📋</div>
+          <h3>Risk Management</h3>
+          <p>The best claim is the one that never happens. Evidence-based documentation strategies, scope-of-practice boundaries, and coordinating with your supervising physician to reduce liability exposure.</p>
+          <div class="cat-meta">
+            <span class="cat-count">9 guides</span>
+            <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ARTICLES -->
+  <section class="section" aria-labelledby="featured-heading">
+    <div class="container">
+      <span class="section-label">Start Here</span>
+      <h2 class="section-title" id="featured-heading">Most-Read Guides</h2>
+      <p class="section-desc">The articles PAs read first — foundational knowledge every physician assistant needs before signing any insurance policy.</p>
+
+      <div class="articles-grid">
+
+        <!-- Featured / large card -->
+        <a href="articles/what-is-pa-malpractice-insurance/" class="article-card article-card--featured">
+          <div class="article-card-img card-bg--blue" aria-hidden="true" style="font-size:4rem;">🛡️</div>
+          <div class="article-card-body">
+            <span class="article-tag">Insurance Basics</span>
+            <h3>What Is PA Malpractice Insurance? A Complete Beginner's Guide</h3>
+            <p>Understand what professional liability insurance covers for physician assistants, what it doesn't, and why PAs need their own individual policy — even when their supervising physician or employer carries coverage. Covers average claim costs, common PA claim types, vicarious liability through the supervisory relationship, and what to expect if a claim is ever filed against you.</p>
+            <div class="article-card-footer" style="padding:0; border:none; margin-top:auto;">
+              <span class="article-read-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                12 min read
+              </span>
+              <span class="article-arrow">Read guide →</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="articles/claims-made-vs-occurrence/" class="article-card">
+          <div class="article-card-img card-bg--teal" aria-hidden="true">⚖️</div>
+          <div class="article-card-body">
+            <span class="article-tag">Insurance Basics</span>
+            <h3>Claims-Made vs. Occurrence for PAs: Which Policy Type Is Right for You?</h3>
+            <p>The single most important decision in PA malpractice insurance — clearly explained with a practical decision framework for every practice setting.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="articles/tail-coverage-guide/" class="article-card">
+          <div class="article-card-img card-bg--navy" aria-hidden="true">📅</div>
+          <div class="article-card-body">
+            <span class="article-tag">Policy Mechanics</span>
+            <h3>Tail Coverage for PAs: The Complete Guide</h3>
+            <p>What tail coverage is, when PAs need it, who pays for it, and how to negotiate it into your employment or supervisory agreement.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="articles/employer-policy-gaps/" class="article-card">
+          <div class="article-card-img card-bg--amber" aria-hidden="true">⚠️</div>
+          <div class="article-card-body">
+            <span class="article-tag">Employed PAs</span>
+            <h3>Your Employer's Policy: 7 Gaps PAs Must Know</h3>
+            <p>Board complaints, moonlighting, locum tenens shifts, telehealth side work — the seven most common coverage gaps that leave employed PAs personally exposed.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>9 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="articles/pa-student-insurance/" class="article-card">
+          <div class="article-card-img card-bg--green" aria-hidden="true">📚</div>
+          <div class="article-card-body">
+            <span class="article-tag">Students & New Grads</span>
+            <h3>PA Student Malpractice Insurance: Do You Need It Before Clinicals?</h3>
+            <p>Most PA programs require coverage before your first clinical rotation — and your program's group policy almost never protects you personally if a claim follows you after graduation.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>8 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="articles/how-much-does-pa-insurance-cost/" class="article-card">
+          <div class="article-card-img card-bg--slate" aria-hidden="true">💰</div>
+          <div class="article-card-body">
+            <span class="article-tag">Buying Guide</span>
+            <h3>How Much Does PA Malpractice Insurance Cost? 2025–2026 Price Guide</h3>
+            <p>Baseline costs by specialty, employment status, and state — plus the factors that drive your premium up or down as a physician assistant.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PAs NEED COVERAGE -->
+  <section class="section section--alt" aria-labelledby="why-heading">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center;">
+        <div>
+          <span class="section-label">Why It Matters</span>
+          <h2 id="why-heading">PAs Face Unique Liability Through the Supervisory Relationship</h2>
+          <p style="color:var(--clr-gray-600); font-size:var(--text-lg); margin-bottom:1.5rem; line-height:1.7;">The PA profession is evolving rapidly — with the title change to "Physician Associate," the Optimal Team Practice (OTP) movement, and 8 states now adopting PA modernization legislation. As scope of practice expands, so does the legal exposure that comes with it.</p>
+          <p style="color:var(--clr-gray-600); margin-bottom:1.5rem; line-height:1.7;">Unlike many other providers, PAs face a unique form of vicarious liability. When a claim is filed, both the PA and the supervising physician can be named — but the supervising physician's insurer will protect the physician's interests, not yours. Your employer's policy represents the institution, not you personally.</p>
+          <p style="color:var(--clr-gray-600); margin-bottom:2rem; line-height:1.7;">Board complaints, scope-of-practice disputes, off-site work, and telehealth across state lines are rarely covered by group employer policies. Individual malpractice coverage ensures you have your own legal representation and license protection — regardless of what happens with your supervisory agreement.</p>
+          <a href="articles/what-is-pa-malpractice-insurance/" class="btn btn--primary">Learn the Basics →</a>
+        </div>
+        <div>
+          <div class="stat-cards">
+            <div class="stat-card">
+              <span class="stat-card-num">168K+</span>
+              <div class="stat-card-label">Licensed PAs practicing in the United States</div>
+              <div class="stat-card-source">Source: NCCPA, 2024</div>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card-num">$187K</span>
+              <div class="stat-card-label">Average indemnity payment per PA malpractice claim</div>
+              <div class="stat-card-source">Source: National Practitioner Data Bank</div>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card-num">1.4–2.4</span>
+              <div class="stat-card-label">Malpractice payments per 1,000 PAs each year</div>
+              <div class="stat-card-source">Source: NPDB Adverse Action Reports</div>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card-num">8 States</span>
+              <div class="stat-card-label">Have adopted PA modernization / OTP legislation</div>
+              <div class="stat-card-source">Source: AAPA Policy & Advocacy, 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MORE ARTICLES: Specialty -->
+  <section class="section" aria-labelledby="specialty-heading">
+    <div class="container">
+      <span class="section-label">By Specialty</span>
+      <h2 class="section-title" id="specialty-heading">Coverage Guides for Every PA Specialty</h2>
+      <p class="section-desc">Your specialty changes your risk profile — and what a solid PA malpractice policy needs to include.</p>
+
+      <div class="articles-grid articles-grid--2col">
+
+        <a href="categories/specialty-guides/#surgical" class="article-card">
+          <div class="article-card-img card-bg--blue" aria-hidden="true" style="height:120px;">🔪</div>
+          <div class="article-card-body">
+            <span class="article-tag">Surgical PA</span>
+            <h3>Surgical PA Malpractice Insurance: First Assist and Operating Room Coverage</h3>
+            <p>Surgical first assist carries heightened liability — wrong-site procedures, post-op complications, and scope questions during emergency cases. Know what your policy must cover.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>11 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="categories/specialty-guides/#emergency" class="article-card">
+          <div class="article-card-img card-bg--red" aria-hidden="true" style="height:120px;">🚑</div>
+          <div class="article-card-body">
+            <span class="article-tag">Emergency Medicine PA</span>
+            <h3>Emergency Medicine PA Insurance: High-Acuity, High-Risk Coverage</h3>
+            <p>EM PAs face missed diagnosis claims, fast-track patient handoff liability, and supervising physician availability questions. Premium implications and what to negotiate.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="categories/specialty-guides/#dermatology" class="article-card">
+          <div class="article-card-img card-bg--purple" aria-hidden="true" style="height:120px;">🔬</div>
+          <div class="article-card-body">
+            <span class="article-tag">Dermatology PA</span>
+            <h3>Dermatology PA Insurance: Procedures, Biopsies, and Cosmetic Risks</h3>
+            <p>Derm PAs perform biopsies, excisions, and sometimes cosmetic procedures. Missed melanoma claims and aesthetic complications require specific policy endorsements.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>9 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+        <a href="categories/specialty-guides/#telehealth" class="article-card">
+          <div class="article-card-img card-bg--teal" aria-hidden="true" style="height:120px;">💻</div>
+          <div class="article-card-body">
+            <span class="article-tag">Telehealth PA</span>
+            <h3>Telehealth PA Insurance: Coverage for Virtual Practice Across State Lines</h3>
+            <p>Telehealth coverage is not automatic — and cross-state licensing creates major gaps. Supervising physician requirements in telehealth vary dramatically by state.</p>
+          </div>
+          <div class="article-card-footer">
+            <span class="article-read-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 min</span>
+            <span class="article-arrow">Read →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="categories/specialty-guides/" class="btn btn--secondary">View All Specialty Guides →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BRAND SECTION -->
+  <section class="cta-section" id="get-coverage" aria-labelledby="cta-heading">
+    <div class="container">
+      <span class="section-label" style="color:rgba(255,255,255,0.7);">Ready for Coverage?</span>
+      <h2 id="cta-heading">Protect Your PA License and Career Today</h2>
+      <p>
+        Now that you understand what to look for, get a quote from a provider that covers physician assistants properly.
+        Individual PA malpractice policies with occurrence coverage options, outside-the-limits defense costs, board complaint protection, and vicarious liability coverage through supervisory relationships.
+      </p>
+      <a href="#" class="btn btn--primary btn--lg">Get My PA Quote →</a>
+      <p class="cta-note">Takes under 5 minutes · No broker fees · A-rated carrier</p>
+    </div>
+  </section>
+
+  <!-- QUICK REFERENCE: State Guide Teaser -->
+  <section class="section section--alt" aria-labelledby="states-heading">
+    <div class="container">
+      <span class="section-label">By State</span>
+      <h2 class="section-title" id="states-heading">Find Your State's PA Practice & Insurance Requirements</h2>
+      <p class="section-desc">Supervisory agreement rules, OTP states, scope-of-practice boundaries, and insurance mandates vary widely. Know your state's PA regulations.</p>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-bottom:2.5rem;">
+        <a href="categories/state-guides/#california" class="btn btn--secondary btn--sm">California</a>
+        <a href="categories/state-guides/#texas" class="btn btn--secondary btn--sm">Texas</a>
+        <a href="categories/state-guides/#florida" class="btn btn--secondary btn--sm">Florida</a>
+        <a href="categories/state-guides/#new-york" class="btn btn--secondary btn--sm">New York</a>
+        <a href="categories/state-guides/#washington" class="btn btn--secondary btn--sm">Washington</a>
+        <a href="categories/state-guides/#michigan" class="btn btn--secondary btn--sm">Michigan</a>
+        <a href="categories/state-guides/#north-carolina" class="btn btn--secondary btn--sm">North Carolina</a>
+        <a href="categories/state-guides/#ohio" class="btn btn--secondary btn--sm">Ohio</a>
+        <a href="categories/state-guides/#pennsylvania" class="btn btn--secondary btn--sm">Pennsylvania</a>
+        <a href="categories/state-guides/#illinois" class="btn btn--secondary btn--sm">Illinois</a>
+        <a href="categories/state-guides/#georgia" class="btn btn--secondary btn--sm">Georgia</a>
+        <a href="categories/state-guides/#arizona" class="btn btn--secondary btn--sm">Arizona</a>
+        <a href="categories/state-guides/#colorado" class="btn btn--secondary btn--sm">Colorado</a>
+        <a href="categories/state-guides/#virginia" class="btn btn--secondary btn--sm">Virginia</a>
+        <a href="categories/state-guides/#new-jersey" class="btn btn--secondary btn--sm">New Jersey</a>
+      </div>
+      <a href="categories/state-guides/" class="btn btn--primary">View All State Guides →</a>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" aria-labelledby="newsletter-heading">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div>
+          <h3 id="newsletter-heading">Get PA Insurance Updates in Your Inbox</h3>
+          <p>New OTP legislation updates, PA modernization news, claim data reports, and educational guides — delivered monthly. No spam, ever.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" novalidate>
+            <input type="email" class="newsletter-input" placeholder="your@email.com" aria-label="Email address" required>
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <p class="newsletter-disclaimer">By subscribing you agree to receive occasional educational emails from PAliability.com. Unsubscribe at any time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── FOOTER ──────────────────────────────────────────────── -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="" class="footer-logo" aria-label="PAliability.com Home">
+          <div class="footer-logo-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6L12 2zm-1 7h2v2h2v2h-2v2h-2v-2H9v-2h2V9z"/></svg>
+          </div>
+          <span class="footer-logo-text">PA<span>liability</span>.com</span>
+        </a>
+        <p>Free, unbiased educational resources for physician assistants and physician associates navigating professional liability and malpractice insurance. Not an insurance company — we help you become an informed buyer.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Insurance Basics</h4>
+        <ul>
+          <li><a href="articles/what-is-pa-malpractice-insurance/">What Is PA Malpractice Insurance?</a></li>
+          <li><a href="articles/claims-made-vs-occurrence/">Claims-Made vs. Occurrence</a></li>
+          <li><a href="articles/tail-coverage-guide/">Tail Coverage Guide</a></li>
+          <li><a href="categories/insurance-101/">View All Basics →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Career Guides</h4>
+        <ul>
+          <li><a href="articles/pa-student-insurance/">PA Students</a></li>
+          <li><a href="articles/employer-policy-gaps/">Employed PAs</a></li>
+          <li><a href="articles/pa-practice-ownership/">PA Practice Owners</a></li>
+          <li><a href="categories/career-stages/">View All →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="categories/specialty-guides/">Specialty Guides</a></li>
+          <li><a href="categories/state-guides/">State Guides</a></li>
+          <li><a href="categories/buying-guide/">Buying Guide</a></li>
+          <li><a href="resources/">External Resources</a></li>
+          <li><a href="about/">About This Site</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 PAliability.com. Educational resource — not legal or insurance advice. Always consult a licensed insurance professional for your specific needs.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy/">Privacy Policy</a>
+        <a href="terms/">Terms of Use</a>
+        <a href="about/">About</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
