@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base href="/pa-mvp/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Answer 6 quick questions to find out what professional liability coverage you need as a physician assistant. Personalized recommendations based on your career stage, specialty, and practice setting.">
+  <title>Coverage Quiz: What PA Malpractice Insurance Do You Need? | PAliability.com</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "PA Coverage Quiz",
+    "description": "Find out what professional liability coverage you need as a physician assistant.",
+    "publisher": {"@type": "Organization", "name": "PAliability.com"}
+  }
+  </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="" class="nav-logo" aria-label="PAliability.com Home">
+      <div class="nav-logo-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6L12 2zm-1 7h2v2h2v2h-2v2h-2v-2H9v-2h2V9z"/></svg>
+      </div>
+      <span class="nav-logo-text">PA<span>liability</span>.com</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li class="nav-item">
+        <a href="categories/insurance-101/">Insurance Basics</a>
+      </li>
+      <li class="nav-item">
+        <a href="categories/career-stages/">Career Guides</a>
+      </li>
+      <li><a href="categories/specialty-guides/">Specialty Guides</a></li>
+      <li><a href="categories/state-guides/">By State</a></li>
+      <li><a href="categories/buying-guide/">Buying Guide</a></li>
+      <li><a href="resources/">Resources</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="nav-search-btn" id="search-btn" aria-label="Open search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <a href="#get-coverage" class="btn btn--primary btn--sm">Get Coverage &rarr;</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <nav>
+    <a href="categories/insurance-101/">Insurance Basics</a>
+    <a href="categories/career-stages/">Career Guides</a>
+    <a href="categories/specialty-guides/">Specialty Guides</a>
+    <a href="categories/state-guides/">By State</a>
+    <a href="categories/buying-guide/">Buying Guide</a>
+    <a href="categories/risk-management/">Risk Management</a>
+    <a href="resources/">External Resources</a>
+    <a href="about/">About</a>
+  </nav>
+  <div class="mobile-menu-cta">
+    <a href="#get-coverage" class="btn btn--primary btn--full">Get PA Coverage &rarr;</a>
+  </div>
+</div>
+
+<div class="search-overlay" id="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" class="search-input" id="search-input" placeholder="Search guides, articles, states…" autocomplete="off" aria-label="Search articles">
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<div class="container">
+
+  <!-- Breadcrumbs -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb" style="margin-top: var(--space-6);">
+    <a href="">Home</a><span class="breadcrumbs-sep">&rsaquo;</span>
+    <a href="categories/buying-guide/">Buying Guide</a><span class="breadcrumbs-sep">&rsaquo;</span>
+    <span>Coverage Quiz</span>
+  </nav>
+
+  <!-- Page Header -->
+  <div style="text-align:center; padding: var(--space-10) 0 var(--space-8);">
+    <span class="section-label">Interactive Tool</span>
+    <h1>What Coverage Do You Actually Need?</h1>
+    <p style="font-size: var(--text-lg); color: var(--clr-gray-600); max-width: 600px; margin: var(--space-3) auto 0;">Answer 6 quick questions and get a personalized coverage recommendation based on your career stage, specialty, and practice setting.</p>
+  </div>
+
+  <!-- Quiz -->
+  <div class="quiz-container" id="coverage-quiz" role="region" aria-label="Coverage recommendation quiz">
+
+    <!-- Progress Bar -->
+    <div class="quiz-progress" aria-hidden="true">
+      <div class="quiz-progress-bar">
+        <div class="quiz-progress-fill" id="quiz-progress-fill" style="width: 0%"></div>
+      </div>
+      <span class="quiz-progress-text" id="quiz-progress-text">0 / 6</span>
+    </div>
+
+    <!-- STEP 1: Career Stage -->
+    <div class="quiz-step active" data-step="1">
+      <h2>What best describes your current career stage?</h2>
+      <p class="quiz-subtitle">Your stage determines the type and amount of coverage you need.</p>
+      <ul class="quiz-options" role="listbox" aria-label="Career stage options">
+        <li class="quiz-option" role="option" data-value="student" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">📚</span>
+          <div class="quiz-option-text">
+            <h4>PA Student</h4>
+            <p>Currently in a PA program, about to start or in clinical rotations.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="new-grad" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🎓</span>
+          <div class="quiz-option-text">
+            <h4>New Graduate / Newly Certified</h4>
+            <p>Graduated within the last 2 years, starting your first PA position.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="employed" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🏥</span>
+          <div class="quiz-option-text">
+            <h4>Employed PA (W-2)</h4>
+            <p>Working for a hospital, clinic, or practice as a W-2 employee.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="independent" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🏢</span>
+          <div class="quiz-option-text">
+            <h4>Independent / Own Practice</h4>
+            <p>Self-employed, 1099 contractor, locum tenens, or running your own clinic.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- STEP 2: Specialty -->
+    <div class="quiz-step" data-step="2">
+      <h2>What is your primary PA specialty?</h2>
+      <p class="quiz-subtitle">Different specialties carry different risk profiles and coverage needs.</p>
+      <ul class="quiz-options" role="listbox" aria-label="Specialty options">
+        <li class="quiz-option" role="option" data-value="primary-care" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">👨&zwj;⚕️</span>
+          <div class="quiz-option-text">
+            <h4>Primary Care / Family Medicine / Internal Medicine</h4>
+            <p>General primary care, chronic disease management, acute visits.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="surgical" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🔪</span>
+          <div class="quiz-option-text">
+            <h4>Surgical / First Assist</h4>
+            <p>Surgical first assist, orthopedics, cardiothoracic, neurosurgery, or other surgical subspecialties.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="emergency" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🚑</span>
+          <div class="quiz-option-text">
+            <h4>Emergency Medicine / Urgent Care / Hospitalist</h4>
+            <p>ER, urgent care, hospital settings, fast-track, high-acuity decision-making.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="other-specialty" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">⚕️</span>
+          <div class="quiz-option-text">
+            <h4>Other (Derm, Psych, OB/GYN, Aesthetics, Peds)</h4>
+            <p>Dermatology, psychiatry, women's health, aesthetics/MedSpa, pediatrics, or other specialty.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- STEP 3: Employer Coverage -->
+    <div class="quiz-step" data-step="3">
+      <h2>Does your employer provide malpractice coverage?</h2>
+      <p class="quiz-subtitle">This is a critical factor in deciding whether you need your own policy.</p>
+      <ul class="quiz-options" role="listbox" aria-label="Employer coverage options">
+        <li class="quiz-option" role="option" data-value="employer-yes" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">✅</span>
+          <div class="quiz-option-text">
+            <h4>Yes, my employer covers me</h4>
+            <p>My employer provides a group professional liability policy that includes me.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="employer-unsure" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">❓</span>
+          <div class="quiz-option-text">
+            <h4>I'm not sure</h4>
+            <p>I think I'm covered but I haven't verified the details or seen the policy.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="employer-no" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">❌</span>
+          <div class="quiz-option-text">
+            <h4>No / I'm self-employed</h4>
+            <p>My employer doesn't provide it, or I'm an independent/1099 contractor.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- STEP 4: Telehealth & Multi-State -->
+    <div class="quiz-step" data-step="4">
+      <h2>Do you practice telehealth or across state lines?</h2>
+      <p class="quiz-subtitle">Cross-state practice creates additional coverage considerations.</p>
+      <ul class="quiz-options" role="listbox" aria-label="Telehealth options">
+        <li class="quiz-option" role="option" data-value="telehealth-yes" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">💻</span>
+          <div class="quiz-option-text">
+            <h4>Yes, I provide telehealth services</h4>
+            <p>I see patients virtually, potentially across state lines.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="telehealth-plan" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">📋</span>
+          <div class="quiz-option-text">
+            <h4>Not yet, but I'm planning to</h4>
+            <p>I'm considering adding telehealth to my practice in the near future.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="telehealth-no" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🏥</span>
+          <div class="quiz-option-text">
+            <h4>No, in-person only</h4>
+            <p>I only see patients in person at one location in one state.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- STEP 5: Side Work / Moonlighting -->
+    <div class="quiz-step" data-step="5">
+      <h2>Do you do any side work or moonlighting?</h2>
+      <p class="quiz-subtitle">Moonlighting, locum tenens, and volunteer work are often not covered by employer policies.</p>
+      <ul class="quiz-options" role="listbox" aria-label="Moonlighting options">
+        <li class="quiz-option" role="option" data-value="moonlight-yes" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🌙</span>
+          <div class="quiz-option-text">
+            <h4>Yes, I moonlight or do locum/contract work</h4>
+            <p>I work per diem, PRN shifts, locum tenens, or contract at other facilities.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="moonlight-volunteer" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🤝</span>
+          <div class="quiz-option-text">
+            <h4>I do volunteer or community health work</h4>
+            <p>Free clinics, community health events, mission trips, or pro bono care.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="moonlight-no" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🏠</span>
+          <div class="quiz-option-text">
+            <h4>No, just my primary position</h4>
+            <p>I only work at one job and don't do outside clinical work.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- STEP 6: Policy Knowledge -->
+    <div class="quiz-step" data-step="6">
+      <h2>Do you know the difference between claims-made and occurrence policies?</h2>
+      <p class="quiz-subtitle">Understanding your policy type is essential to avoiding dangerous coverage gaps.</p>
+      <ul class="quiz-options" role="listbox" aria-label="Policy knowledge options">
+        <li class="quiz-option" role="option" data-value="knows-policy" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">💡</span>
+          <div class="quiz-option-text">
+            <h4>Yes, I understand the difference</h4>
+            <p>I know how claims-made and occurrence policies work and their implications.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="heard-policy" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🤔</span>
+          <div class="quiz-option-text">
+            <h4>I've heard of them but I'm fuzzy on the details</h4>
+            <p>I know there are different types but couldn't confidently explain the difference.</p>
+          </div>
+        </li>
+        <li class="quiz-option" role="option" data-value="no-policy" tabindex="0">
+          <span class="quiz-option-icon" aria-hidden="true">🆕</span>
+          <div class="quiz-option-text">
+            <h4>No, this is all new to me</h4>
+            <p>I haven't learned about policy types yet.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="quiz-nav" id="quiz-nav">
+      <button class="btn btn--secondary btn--sm" id="quiz-back" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px;"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back
+      </button>
+      <button class="btn btn--primary" id="quiz-next" disabled>
+        Next
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <!-- RESULTS -->
+    <div class="quiz-result" id="quiz-result">
+      <div class="quiz-result-header">
+        <div class="quiz-result-icon" aria-hidden="true">🛡️</div>
+        <h2>Your Coverage Recommendation</h2>
+        <p id="quiz-result-summary">Based on your answers, here's what we recommend for your situation.</p>
+      </div>
+
+      <div style="text-align:center; margin-bottom: var(--space-6);">
+        <span class="quiz-risk-badge" id="quiz-risk-badge">Your Risk Level</span>
+      </div>
+
+      <div class="quiz-rec-cards" id="quiz-rec-cards">
+        <!-- Populated by JavaScript -->
+      </div>
+
+      <div class="quiz-next-steps">
+        <h3>Your Next Steps</h3>
+        <ol class="quiz-next-steps-list" id="quiz-next-steps">
+          <!-- Populated by JavaScript -->
+        </ol>
+      </div>
+
+      <div class="quiz-result-actions">
+        <a href="articles/what-is-pa-malpractice-insurance/" class="btn btn--primary">Read the Insurance Basics Guide &rarr;</a>
+        <button class="btn btn--secondary" id="quiz-retake">Retake Quiz</button>
+      </div>
+    </div>
+
+  </div><!-- /quiz-container -->
+
+  <!-- Disclaimer -->
+  <div style="max-width: 720px; margin: var(--space-10) auto var(--space-16); padding: var(--space-4) var(--space-5); background: var(--clr-gray-50); border: 1px solid var(--clr-gray-200); border-radius: var(--radius-md); font-size: var(--text-sm); color: var(--clr-gray-500); line-height: 1.6;">
+    <strong style="color: var(--clr-gray-700);">Disclaimer:</strong> This quiz provides general educational guidance only. It is not legal advice, insurance advice, or a substitute for consulting with a licensed insurance professional. Coverage needs vary by individual situation, state laws, employer arrangements, and supervisory agreements. Always review policy documents carefully and consult a qualified insurance agent for personalized recommendations.
+  </div>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="" class="footer-logo" aria-label="PAliability.com Home">
+          <div class="footer-logo-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6L12 2zm-1 7h2v2h2v2h-2v2h-2v-2H9v-2h2V9z"/></svg>
+          </div>
+          <span class="footer-logo-text">PA<span>liability</span>.com</span>
+        </a>
+        <p>Free, unbiased educational resources for physician assistants and physician associates navigating professional liability and malpractice insurance.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Insurance Basics</h4>
+        <ul>
+          <li><a href="articles/what-is-pa-malpractice-insurance/">What Is PA Malpractice Insurance?</a></li>
+          <li><a href="articles/claims-made-vs-occurrence/">Claims-Made vs. Occurrence</a></li>
+          <li><a href="articles/tail-coverage-guide/">Tail Coverage Guide</a></li>
+          <li><a href="categories/insurance-101/">View All Basics &rarr;</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Career Guides</h4>
+        <ul>
+          <li><a href="articles/pa-student-insurance/">PA Students</a></li>
+          <li><a href="articles/employer-policy-gaps/">Employed PAs</a></li>
+          <li><a href="articles/pa-practice-ownership/">PA Practice Owners</a></li>
+          <li><a href="categories/career-stages/">View All &rarr;</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="categories/specialty-guides/">Specialty Guides</a></li>
+          <li><a href="categories/state-guides/">State Guides</a></li>
+          <li><a href="categories/buying-guide/">Buying Guide</a></li>
+          <li><a href="resources/">External Resources</a></li>
+          <li><a href="about/">About This Site</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PAliability.com. Educational resource &mdash; not legal or insurance advice.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy/">Privacy Policy</a>
+        <a href="terms/">Terms of Use</a>
+        <a href="about/">About</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
